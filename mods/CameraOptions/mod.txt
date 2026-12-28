@@ -1,0 +1,1 @@
+Camera settings per camera type (Standing, Walking, Running, Sprinting, Look Down, Locked) in Options > Gameplay > Camera, with live preview.

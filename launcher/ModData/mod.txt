@@ -1,0 +1,1 @@
+﻿Mod data loader (core): applies the data changes each installed mod pak carries (items, shop rows, attack rows)

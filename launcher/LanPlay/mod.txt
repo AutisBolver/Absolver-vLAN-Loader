@@ -1,0 +1,1 @@
+Host and join from the altar menu > LAN. "Launch offline / LAN" always loads it, also when it is unticked.
