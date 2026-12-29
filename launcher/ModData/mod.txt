@@ -1,1 +1,2 @@
 Needed by most pak mods. Loads their items, shop entries and attack data into the game.
+Version=1.0

@@ -1,0 +1,2 @@
+Adds Boss Rush to the Downfall menu: a start room and three boss arenas. In normal LAN Downfall it also puts all players in the same dungeon. All players need it.
+Version=1.0
