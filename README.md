@@ -1,6 +1,6 @@
 # Absolver vLAN Loader
 
-Mod launcher for the PC (Steam) version of Absolver: install mods, play on LAN, go back to the original game.
+Mod launcher for the PC versions of Absolver (Steam and GOG): install mods, play on LAN, go back to the original game.
 
 ## Install
 
@@ -22,7 +22,7 @@ Click Revert to vanilla. The launcher removes all mods that it installed and put
 
 ## Mods
 
-Launcher version: 1.0 ([History](launcher/HISTORY.md))
+Launcher version: 1.1 ([History](launcher/HISTORY.md))
 
 | Mod | Version | What it does | History |
 |---|---|---|---|

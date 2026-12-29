@@ -1,1 +1,1 @@
-﻿Mod data loader (core): applies the data changes each installed mod pak carries (items, shop rows, attack rows)
+Needed by most pak mods. Loads their items, shop entries and attack data into the game.
