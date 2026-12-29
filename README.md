@@ -26,7 +26,7 @@ Launcher version: 1.1 ([History](launcher/HISTORY.md))
 
 | Mod | Version | What it does | History |
 |---|---|---|---|
-| Camera options | 1.0 | Camera settings for each camera type in Options > Gameplay > Camera, with live preview. | [History](mods/CameraOptions/HISTORY.md) |
+| Camera options | 1.1 | Adds camera distance, offset, field of view and shoulder settings to Options > Gameplay > Camera. Standing, walking, running, sprinting, looking down and locked on each have their own. | [History](mods/CameraOptions/HISTORY.md) |
 
 ## Notes
 

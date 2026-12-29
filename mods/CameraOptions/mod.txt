@@ -1,1 +1,1 @@
-Camera settings per camera type (Standing, Walking, Running, Sprinting, Look Down, Locked) in Options > Gameplay > Camera, with live preview.
+Adds camera distance, offset, field of view and shoulder settings to Options > Gameplay > Camera. Standing, walking, running, sprinting, looking down and locked on each have their own.

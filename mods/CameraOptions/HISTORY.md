@@ -1,5 +1,10 @@
 # Camera options
 
+## 1.1 - 2026-12-29
+Works with the GOG version of the game too. The settings are the same as before.
+
+Files: [CameraOptions-v1.1](https://github.com/AutisBolver/Absolver-vLAN-Loader/tree/CameraOptions-v1.1/mods/CameraOptions)
+
 ## 1.0 - 2026-12-28
 First release
 
