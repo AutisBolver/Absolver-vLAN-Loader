@@ -1,1 +1,2 @@
 Adds camera distance, offset, field of view and shoulder settings to Options > Gameplay > Camera. Standing, walking, running, sprinting, looking down and locked on each have their own.
+Version=1.2

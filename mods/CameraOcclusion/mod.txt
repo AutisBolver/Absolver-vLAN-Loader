@@ -1,0 +1,2 @@
+While you are locked on, walls and objects that block the view become see-through, so the camera no longer moves in close.
+Version=1.0

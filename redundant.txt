@@ -1,0 +1,25 @@
+# Old mods the launcher offers to remove.
+#
+# One mod per line:   old mod | replaced by | reason
+#
+#   old mod       dll:<folder in NativeMods>  or  pak:<pak name without .pak; leading z's don't matter>
+#   replaced by   the mod that must be installed first, with the oldest version that works.
+#                 Write - if the old mod is no longer needed at all.
+#   reason        shown to the player after the mod name. Plain ASCII, up to 120 characters.
+#
+# The launcher downloads this file with the update list. It never removes anything without asking.
+# After a change:   python Tools/release/publish.py commit -m "Update the old mods list"   then push.
+
+dll:BossDefense      | dll:BossRush 1.1    | now part of Boss Rush
+pak:BossLevel4_P     | pak:BossRush_P 1.1  | now part of Boss Rush
+pak:BossResilience_P | pak:BossRush_P 1.1  | now part of Boss Rush
+dll:LanFixes         | dll:LanPlay 1.1     | now part of LanPlay
+dll:TeamPicker       | dll:LanPlay 1.2     | now part of LanPlay
+dll:CrowdFix         | dll:GameFixes 1.0   | now part of GameFixes
+dll:EffectFix        | dll:GameFixes 1.0   | now part of GameFixes
+dll:NetFixes         | dll:GameFixes 1.0   | now part of GameFixes
+dll:ParryFix         | dll:GameFixes 1.0   | now part of GameFixes
+dll:ThrustFix        | dll:GameFixes 1.0   | now part of GameFixes
+pak:Attack3_4Slot_Menu_P | pak:4 slot sequence 1.1 | 4 slot sequence now works together with Attack 3
+pak:720 double kick plus | pak:720TripleKick_P 1.0 | old version of 720 Triple Kick
+pak:720 double kick vanilla | pak:720TripleKick_P 1.0 | old version of 720 Triple Kick

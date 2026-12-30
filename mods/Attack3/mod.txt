@@ -1,0 +1,2 @@
+Adds one more attack slot to your deck. You can use it from any stance with its own key (4 by default), and it costs shards.
+Version=1.1

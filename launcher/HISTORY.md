@@ -1,5 +1,10 @@
 # Mod launcher
 
+## 1.3 - 2026-12-30
+New: text chat (press Y) and the match lobby are part of LanPlay, so Team picker is no longer needed. The launcher offers to remove replaced mods. LAN is still being tested. Boss Rush 1.0 cannot use the chosen difficulty or level 4 until its next update.
+
+Files: [Launcher-v1.3](https://github.com/AutisBolver/Absolver-vLAN-Loader/tree/Launcher-v1.3/launcher)
+
 ## 1.2 - 2026-12-29
 Mods and the launcher now show their version. Right-click a mod for its settings, to go back to an older version, or to remove it. Vanilla (no paks) checkbox for online play, up to 2 older versions of each mod are kept, and the update window shows what changed.
 
