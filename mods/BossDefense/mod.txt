@@ -1,2 +1,0 @@
-Downfall bosses 1 and 2 time their Shadow Avoid and escape stun-locks. Boss 2 no longer uses Silence. In Boss Rush level 4, boss pairs use Unit and Scatter Mode. The host needs it, and all LAN players should have it.
-Version=1.0

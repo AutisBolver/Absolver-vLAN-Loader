@@ -1,2 +1,0 @@
-Adds a LAN lobby to the game mode menu for 1v1, 3v3 and Downfall. Players pick their slots and the host sets the match options. All players need it.
-Version=1.0
