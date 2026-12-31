@@ -30,7 +30,7 @@ Launcher version: 1.5 ([History](launcher/HISTORY.md))
 | Camera options | 1.2 | Adds camera distance, offset, field of view and shoulder settings to Options > Gameplay > Camera. Standing, walking, running, sprinting, looking down and locked on each have their own. | [History](mods/CameraOptions/HISTORY.md) |
 | Camera occlusion | 1.0 | While you are locked on, walls and objects that block the view become see-through, so the camera no longer moves in close. | [History](mods/CameraOcclusion/HISTORY.md) |
 | Match HUD | 1.1 | Shows match info at the top right: whether you are the host, match time, player names and ping, and wins in 1v1. When two players train together in meditation, it shows the damage each of them took. | [History](mods/MatchHud/HISTORY.md) |
-| Boss Rush | 1.1 | Adds Boss Rush to the Downfall menu: a start room and three boss arenas. Bosses fight smarter, also in normal Downfall (see Options). In LAN Downfall all players get the same dungeon. All players need it. Pick difficulty 1 to 4 in the match lobby. | [History](mods/BossRush/HISTORY.md) |
+| Boss Rush | 1.2 | Adds Boss Rush to the Downfall menu: a start room and three boss arenas. Bosses fight smarter, also in normal Downfall (see Options). In LAN Downfall all players get the same dungeon. All players need it. Pick difficulty 1 to 4 in the match lobby. | [History](mods/BossRush/HISTORY.md) |
 
 ## Notes
 
