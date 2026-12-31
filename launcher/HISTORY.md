@@ -1,5 +1,10 @@
 # Mod launcher
 
+## 1.6 - 2026-12-31
+Chat keeps your unfinished text and the keyboard after a death or a loading screen, and stays above the menu button in practice. Invites and waiting notices also show over menus, F8 and F9 work there too.
+
+Files: [Launcher-v1.6](https://github.com/AutisBolver/Absolver-vLAN-Loader/tree/Launcher-v1.6/launcher)
+
 ## 1.5 - 2026-12-31
 Chat fix in LanPlay: messages that arrive while the chat is open no longer disappear when you close it, and the list goes back to the newest message.
 

@@ -1,2 +1,2 @@
 Shows match info at the top right: whether you are the host, match time, player names and ping, and wins in 1v1. When two players train together in meditation, it shows the damage each of them took.
-Version=1.1
+Version=1.2
