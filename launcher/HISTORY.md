@@ -1,5 +1,10 @@
 # Mod launcher
 
+## 1.4 - 2026-12-31
+New: invite a player to train with you in meditation. They accept with F9 or decline with F8, or use the meditation menu. Practice also has a Guardbreak mode. A notice shows who waits at the altar for a match.
+
+Files: [Launcher-v1.4](https://github.com/AutisBolver/Absolver-vLAN-Loader/tree/Launcher-v1.4/launcher)
+
 ## 1.3 - 2026-12-30
 New: text chat (press Y) and the match lobby are part of LanPlay, so Team picker is no longer needed. The launcher offers to remove replaced mods. LAN is still being tested. Boss Rush 1.0 cannot use the chosen difficulty or level 4 until its next update.
 
