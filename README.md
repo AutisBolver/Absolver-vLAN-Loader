@@ -22,7 +22,7 @@ Click Revert to vanilla. The launcher removes all mods that it installed and put
 
 ## Mods
 
-Launcher version: 1.4 ([History](launcher/HISTORY.md))
+Launcher version: 1.5 ([History](launcher/HISTORY.md))
 
 | Mod | Version | What it does | History |
 |---|---|---|---|

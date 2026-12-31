@@ -1,5 +1,10 @@
 # Mod launcher
 
+## 1.5 - 2026-12-31
+Chat fix in LanPlay: messages that arrive while the chat is open no longer disappear when you close it, and the list goes back to the newest message.
+
+Files: [Launcher-v1.5](https://github.com/AutisBolver/Absolver-vLAN-Loader/tree/Launcher-v1.5/launcher)
+
 ## 1.4 - 2026-12-31
 New: invite a player to train with you in meditation. They accept with F9 or decline with F8, or use the meditation menu. Practice also has a Guardbreak mode. A notice shows who waits at the altar for a match.
 

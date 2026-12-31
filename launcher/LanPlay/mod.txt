@@ -1,2 +1,2 @@
 Lets you host and join games from the altar menu > LAN, set up 1v1, 3v3 and Downfall matches in a lobby, invite a player to train with you in meditation, and chat by text (press Y). Also fixes the usual LAN bugs and crashes. Always loads when you launch offline / LAN, even when unticked.
-Version=1.3
+Version=1.4
