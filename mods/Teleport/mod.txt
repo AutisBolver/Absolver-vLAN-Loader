@@ -1,0 +1,2 @@
+Adds teleport buttons. Go to another player from the Esc or altar menu, or to any altar you have unlocked from the altar menu.
+Version=1.1

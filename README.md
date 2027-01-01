@@ -27,6 +27,7 @@ Launcher version: 1.6 ([History](launcher/HISTORY.md))
 | Mod | Version | What it does | History |
 |---|---|---|---|
 | Attack 3 (extra attack) | 1.1 | Adds one more attack slot to your deck. You can use it from any stance with its own key (4 by default), and it costs shards. | [History](mods/Attack3/HISTORY.md) |
+| Teleport | 1.1 | Adds teleport buttons. Go to another player from the Esc or altar menu, or to any altar you have unlocked from the altar menu. | [History](mods/Teleport/HISTORY.md) |
 | Camera options | 1.2 | Adds camera distance, offset, field of view and shoulder settings to Options > Gameplay > Camera. Standing, walking, running, sprinting, looking down and locked on each have their own. | [History](mods/CameraOptions/HISTORY.md) |
 | Camera occlusion | 1.0 | While you are locked on, walls and objects that block the view become see-through, so the camera no longer moves in close. | [History](mods/CameraOcclusion/HISTORY.md) |
 | Match HUD | 1.2 | Shows match info at the top right: whether you are the host, match time, player names and ping, and wins in 1v1. When two players train together in meditation, it shows the damage each of them took. | [History](mods/MatchHud/HISTORY.md) |
